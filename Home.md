@@ -1,3 +1,5 @@
+Iterative Learning Control: Variants for Linear and Nonlinear systems.
+
 Modified iterative learning control (ILC) Arimoto algorithms to handle linear and nonlinear dynamical systems.
 
 A SISO 2d state transition system example:
